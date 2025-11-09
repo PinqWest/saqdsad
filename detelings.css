@@ -1,0 +1,161 @@
+/* --- Îáùèå ñòèëè è ïåðåìåííûå (áåç èçìåíåíèé) --- */
+:root {
+    --main-bg-color: #000000;
+    --footer-bg-color: #1a1a1a;
+    --text-color: #ffffff;
+    --border-color: #444444;
+    /* ... è äðóãèå ïåðåìåííûå ... */
+}
+
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background-color: var(--main-bg-color);
+    color: var(--text-color);
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 100%;
+    background-color: var(--main-bg-color);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* Çàñòàâëÿåì êîíòåéíåð çàíèìàòü âñþ âûñîòó ýêðàíà */
+}
+
+/* --- Øàïêà è Ïîäâàë (ñ íåáîëüøèìè ïðàâêàìè äëÿ èêîíîê) --- */
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    position: relative;
+    z-index: 10;
+    flex-shrink: 0;
+}
+
+.logo{
+    background-image: url('images/Vagrus-mini 1.png');
+    width: 74px;
+    height: 74px;
+    background-size: 60%;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.navigation a {
+    color: var(--text-color);
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 1.1rem;
+    font-weight: 400;
+}
+
+.profile-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.icon-profile, .icon-telegram {
+    width: 32px;
+    height: 32px;
+    border: 1px solid var(--text-color);
+    border-radius: 50%;
+    background-size: 60%;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.icon-profile {
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>');
+}
+
+.icon-telegram {
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white"><path d="M22 2L2 9.5l7.5 2.5L12 19.5L22 2zm-3.5-1.5L10 12.5l-1.5-5L18.5.5z"/></svg>');
+}
+
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: var(--footer-bg-color);
+    margin-top: auto; /* Ïðèæèìàåì ïîäâàë ê íèçó */
+}
+
+    .footer .phone-number {
+        font-size: 1.2rem;
+        font-weight: 500;
+    }
+
+/* --- ÍÎÂÛÅ ÑÒÈËÈ ÄËß ÑÒÐÀÍÈÖÛ ÄÅÒÅÉËÈÍÃÀ --- */
+
+.detailing-page .main-content {
+    flex-grow: 1; /* Ïîçâîëÿåì îñíîâíîìó êîíòåíòó çàíÿòü âñå äîñòóïíîå ìåñòî */
+    display: flex;
+}
+
+.hero-detailing {
+    width: 100%;
+    background-image: url('images/photo_2025-06-24_10-22-35.jpg');
+    background-size: cover;
+    background-position: center 30%; /* Ñìåùàåì ôîí íåìíîãî ââåðõ */
+    display: flex;
+    align-items: center;
+    padding: 40px 60px;
+    position: relative;
+}
+
+    .hero-detailing::before { /* Ëåãêîå çàòåìíåíèå äëÿ ëó÷øåé ÷èòàåìîñòè òåêñòà */
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: linear-gradient(to right, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0) 60%);
+    }
+
+.hero-text-content {
+    position: relative; /* ×òîáû òåêñò áûë ïîâåðõ çàòåìíåíèÿ */
+    z-index: 1;
+    max-width: 450px; /* Îãðàíè÷èâàåì øèðèíó òåêñòîâîãî áëîêà */
+}
+
+    .hero-text-content h1 {
+        font-size: 3.5rem;
+        font-weight: 700;
+        margin: 0 0 25px 0;
+    }
+
+    .hero-text-content p {
+        font-size: 1.25rem;
+        line-height: 1.6;
+        margin: 0 0 30px 0;
+    }
+
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+}
+
+/* Èñïîëüçóåì óæå ñóùåñòâóþùèé êëàññ êíîïîê, íî ìîæíî è ïåðåîïðåäåëèòü */
+.action-btn.secondary {
+    background: none;
+    color: var(--text-color);
+    border: 2px solid var(--text-color);
+    border-radius: 25px;
+    padding: 12px 40px;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+    .action-btn.secondary:hover {
+        background-color: var(--text-color);
+        color: var(--main-bg-color);
+    }

@@ -1,0 +1,237 @@
+body {
+    margin: 0;
+    font-family: sans-serif;
+    color: #fff;
+    background-color: #1a1a1a;
+    overflow-x: hidden;
+
+}
+
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    position: relative;
+    z-index: 10;
+    flex-shrink: 0;
+}
+
+.logo {
+    font-size: 2.5rem;
+    font-weight: 700;
+    font-style: italic;
+}
+
+    .logo .logo-alt {
+        color: var(--accent-red);
+    }
+
+.navigation a {
+    color: var(--text-color);
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 1.1rem;
+    font-weight: 400;
+}
+
+.profile-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.icon-profile, .icon-telegram {
+    width: 32px;
+    height: 32px;
+    border: 1px solid var(--text-color);
+    border-radius: 50%;
+    background-size: 60%;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.icon-profile {
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>');
+}
+
+.icon-telegram {
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white"><path d="M22 2L2 9.5l7.5 2.5L12 19.5L22 2zm-3.5-1.5L10 12.5l-1.5-5L18.5.5z"/></svg>');
+}
+.logo {
+    width: 50px;
+    height: auto;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+nav li {
+    margin-left: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #fff;
+}
+
+.icons {
+    display: flex;
+    align-items: center;
+}
+
+.icon {
+    margin-left: 20px;
+    font-size: 1.2em;
+}
+
+.hero {
+    position: relative;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    min-height: 800px;
+    padding: 20px;
+}
+
+.main-content-img img{
+    width: 350px;
+    margin-left: 20px;
+}
+.hero-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    width: 300px;
+    background-color: rgba(0, 0, 0, 0.8);
+    padding: 20px;
+    border-radius: 10px;
+    margin-left: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+.hero-title {
+    font-size: 3em;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #f00;
+}
+
+    .hero-title span {
+        color: #a020f0;
+    }
+
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-control {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid rgba(0,0,139, 0.5);
+    border-radius: 5px;
+    background-color: #222;
+    color: #fff;
+    font-size: 1em;
+}
+
+.btn {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    border: 1px solid white;
+    border-radius: 5px;
+    background-color: transparent;
+    color: #fff;
+    font-size: 1em;
+    cursor: pointer;
+    text-align: center;
+}
+
+    .btn:hover {
+        background-color: #ddd;
+        color: black;
+    }
+
+footer {
+    background-color: #222;
+    padding: 20px;
+    text-align: center;
+    font-size: 0.9em;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-logo {
+    width: 50px;
+    height: auto;
+}
+
+.footer-text {
+    margin-left: 20px;
+}
+
+.footer-text-right {
+    text-align: right;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 10px;
+    }
+
+    nav ul {
+        margin-top: 10px;
+        flex-direction: column;
+    }
+
+    nav li {
+        margin: 5px 0;
+    }
+
+    .icons {
+        margin-top: 10px;
+    }
+
+    .hero {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-content {
+        width: 90%;
+        margin-left: 0;
+        margin-bottom: 20px;
+    }
+
+    .hero-title {
+        font-size: 2.5em;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-logo,
+    .footer-text-right {
+        margin-bottom: 10px;
+    }
+}

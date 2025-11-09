@@ -1,0 +1,259 @@
+/* --- Îáùèå ïåðåìåííûå è ñáðîñ ñòèëåé --- */
+:root {
+    --main-bg-color: #000000;
+    --footer-bg-color: #1a1a1a;
+    --text-color: #ffffff;
+    --text-secondary-color: #b0b0b0;
+    --border-color: #444444;
+}
+
+ html, body {
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            font-family: 'Roboto', sans-serif;
+        }
+        
+        .page-container {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        
+        main.scroll-container {
+            flex: 1;
+            overflow-y: auto;
+        }
+        
+        .footer {
+            background: #333;
+            color: white;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+.phone-number {
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    position: relative;
+    z-index: 10;
+    flex-shrink: 0;
+    background-color: black;
+}
+
+.logo{
+    background-image: url('images/Vagrus-mini 1.png');
+    width: 74px;
+    height: 74px;
+    background-size: 60%;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.navigation a {
+    color: var(--text-color);
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 1.1rem;
+    font-weight: 400;
+}
+
+.profile-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.icon-profile, .icon-telegram {
+    width: 32px;
+    height: 32px;
+    border: 1px solid var(--text-color);
+    border-radius: 50%;
+    background-size: 60%;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.icon-profile {
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>');
+}
+
+.icon-telegram {
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white"><path d="M22 2L2 9.5l7.5 2.5L12 19.5L22 2zm-3.5-1.5L10 12.5l-1.5-5L18.5.5z"/></svg>');
+}
+
+
+
+
+/* --- Êîíòåéíåð äëÿ ñêðîëëèíãà è ñåêöèè --- */
+.scroll-container {
+    width: 100%;
+    height: 100vh;
+    overflow-y: scroll;
+    scroll-snap-type: y mandatory;
+}
+
+.scroll-section {
+    height: 100vh;
+    width: 100%;
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+    box-sizing: border-box;
+    padding: 10px 60px 80px; /* ÈÇÌÅÍÅÍÎ: Óâåëè÷åí âåðõíèé îòñòóï äëÿ øàïêè */
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Âûðàâíèâàíèå ïî óìîë÷àíèþ */
+    position: relative;
+    background-size: cover;
+    background-position: center center;
+}
+
+    .scroll-section::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-color: rgba(0, 0, 0, 0.5);
+        z-index: 1;
+    }
+
+.section-content {
+    position: relative;
+    z-index: 2;
+    max-width: 1200px;
+    margin: 0 auto;
+
+}
+
+/* --- Ñòèëè äëÿ êîíêðåòíûõ ñåêöèé --- */
+
+/* Ñåêöèÿ 1: Íàøè ïàðòíåðû */
+#partners {
+    background-image: url('images/partners_1.png');
+}
+
+    #partners h1 {
+        font-size: 2.5rem;
+        font-weight: 700;
+        margin-bottom: 30px;
+    }
+
+.logos-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 30px;
+    align-items: center;
+}
+
+    .logos-grid img {
+        max-height: 100px;
+        margin-right: 50px;
+        border-radius: 30px;
+    }
+
+#partners p {
+    max-width: 800px;
+    line-height: 1.6;
+    color: white;
+}
+
+/* Ñåêöèÿ 2: Ôîðâàðä Àâòî (ÈÇÌÅÍÅÍÎ) */
+#forward-auto {
+    background-image: url('images/forvard.png');
+    /* ÈÇÌÅÍÅÍÎ: Ïðèæèìàåì êîíòåíò ê íèçó, êàê íà ìàêåòå */
+    justify-content: flex-start;
+ 
+}
+
+.partner-block {
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+    .partner-block img.logo {
+        max-width: 150px;
+        transform: none;
+        font-style: normal;
+    }
+
+    .partner-block p {
+        max-width: 600px;
+        line-height: 1.6;
+        font-size: 1.1rem;
+    }
+
+
+/* Ñåêöèÿ 4: Brembo (ÈÇÌÅÍÅÍÎ) */
+#brembo {
+    background-image: url('images/brembo.png');
+    justify-content:flex-start;
+}
+
+    #brembo::before {
+        display: none; /* Óáèðàåì îáùåå çàòåìíåíèå, ò.ê. ôîí è òàê òåìíûé */
+    }
+
+.partner-block {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+    .partner-block img.logo {
+        max-width: 350px;
+        transform: none;
+        font-style: normal;
+        border-radius: 30px;
+    }
+
+    .partner-block p {
+        max-width: 600px;
+        line-height: 1.6;
+        font-size: 1.1rem;
+        color: white;
+    }
+
+
+/* Ñåêöèÿ 5: Garrett */
+#garrett {
+    background-color: #111;
+}
+
+    #garrett::before {
+        display: none;
+    }
+
+    #garrett .partner-block {
+        align-items: flex-start;
+    }
+
+.garrett-text {
+    display: flex;
+    gap: 40px;
+    margin-top: 30px;
+}
+
+    .garrett-text p {
+        flex: 1;
+        color: var(--text-secondary-color);
+        line-height: 1.6;
+        color: white;
+    }
+
+img.product-image {
+    max-width: 400px;
+    border-radius: 10px;
+}
